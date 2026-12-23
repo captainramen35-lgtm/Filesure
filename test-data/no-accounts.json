@@ -1,0 +1,21 @@
+{
+  "note": "Test fixture: company has non-financial filings but no Accounts records.",
+  "company": "No Accounts Test Pvt Ltd",
+  "filings": [
+    {
+      "id": "N1001",
+      "form": "Incorporation",
+      "filed": "2024-06-10",
+      "financial_year": null,
+      "directors": ["Priya Nair", "Rohan Kulkarni"],
+      "capital_inr": 500000
+    },
+    {
+      "id": "N1002",
+      "form": "Annual return",
+      "filed": "2025-11-15",
+      "financial_year": "2024-25",
+      "shareholders": 2
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "note": "Test fixture: single financial year company (made-up data).",
+  "company": "Narmada Fresh Foods Private Limited",
+  "filings": [
+    {
+      "id": "O1001",
+      "form": "Incorporation",
+      "filed": "2024-04-01",
+      "financial_year": null,
+      "directors": ["Kavita Desai"],
+      "capital_inr": 250000
+    },
+    {
+      "id": "O1010",
+      "form": "Accounts",
+      "filed": "2025-10-18",
+      "financial_year": "2024-25",
+      "unit": "lakhs",
+      "revenue": 74.5,
+      "profit": 6.8
+    },
+    {
+      "id": "O1011",
+      "form": "Annual return",
+      "filed": "2025-11-22",
+      "financial_year": "2024-25",
+      "shareholders": 1
+    }
+  ]
+}

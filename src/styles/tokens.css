@@ -1,0 +1,73 @@
+:root {
+  /* Warm archival cream palette (light mode, editorial dossier feel) */
+  --color-paper: #EFE7D8;         /* outer warm linen canvas */
+  --color-white: #FBF8F1;         /* main ivory-cream reading sheet */
+  --color-surface-soft: #F3EDE0;  /* soft parchment tint (hover / missing band) */
+  --color-surface-band: #EFE8DA;  /* slightly deeper cream (upload footer band) */
+
+  /* Fountain-pen ink scale */
+  --color-ink: #181E2B;
+  --color-ink-muted: #4E493F;
+  --color-ink-subtle: #625B4F;
+
+  /* Data colours (strictly semantic) */
+  --color-revenue: #1F44C9;       /* deep cobalt — pops on warm cream */
+  --color-revenue-track: #E9E1D2; /* warm cream bar track */
+  --color-profit: #0F8A5F;        /* green — profit swatch */
+  --color-profit-text: #0A6343;   /* 6.88:1 on cream sheet */
+  --color-loss: #D64533;          /* red — loss swatch */
+  --color-loss-text: #A82E1F;     /* 6.44:1 on cream sheet */
+  --color-flag: #E8A623;          /* marigold — data flags only */
+  --color-flag-bg: #F8EBD0;       /* warm marigold cream wash */
+  --color-flag-text: #5E3D00;     /* 8.30:1 on flag bg */
+
+  /* Warm taupe ledger rules */
+  --color-rule: #D8CEBC;
+  --color-rule-strong: #B5A892;
+  --color-frame: #CFC3AE;
+
+  /* Typography */
+  --font-display: 'Bricolage Grotesque', system-ui, -apple-system, sans-serif;
+  --font-body: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+
+  /* Stronger editorial type scale */
+  --text-display: clamp(2.1rem, 4.9vw, 3.45rem);
+  --text-lead: clamp(1.22rem, 2.25vw, 1.62rem);
+  --text-h2: clamp(1.45rem, 2.3vw, 1.9rem);
+  --text-h3: 1.0625rem;
+  --text-fact: clamp(1.38rem, 2.2vw, 1.72rem);
+  --text-body: 1rem;
+  --text-sm: 0.9375rem;
+  --text-xs: 0.84375rem;
+
+  --leading-tight: 1.06;
+  --leading-snug: 1.3;
+  --leading-normal: 1.58;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;   /* 4px */
+  --space-2: 0.5rem;    /* 8px */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-5: 1.25rem;   /* 20px */
+  --space-6: 1.5rem;    /* 24px */
+  --space-8: 2rem;      /* 32px */
+  --space-10: 2.5rem;   /* 40px */
+  --space-12: 3rem;     /* 48px */
+  --space-16: 4rem;     /* 64px */
+
+  /* Layout & controls */
+  --container-max: 1080px;
+  --radius-sm: 3px;
+  --radius-md: 4px;
+  --tap-target: 44px;
+
+  /* Single motion: bar growth once on load */
+  --bar-duration: 720ms;
+  --bar-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}

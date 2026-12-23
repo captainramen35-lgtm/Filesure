@@ -1,0 +1,50 @@
+{
+  "note": "Test fixture: very long unbroken and spaced company, director, and lender names (made-up data).",
+  "company": "ShriVishwakarmaIndustrialPackagingAndAutomatedLogisticsSolutionsEnterprisesOfMaharashtraPrivateLimitedVeryLongNameWithoutBreakForOverflowTesting",
+  "filings": [
+    {
+      "id": "L1001",
+      "form": "Incorporation",
+      "filed": "2022-05-14",
+      "financial_year": null,
+      "directors": [
+        "Dr. Venkatasubramanian Narayanaswamy Iyer-Chatterjee",
+        "Shrimati Padmavathi Balasubramanian-Deshmukh-Patwardhan"
+      ],
+      "capital_inr": 1000000
+    },
+    {
+      "id": "L1002",
+      "form": "Loan registered",
+      "filed": "2023-02-10",
+      "financial_year": null,
+      "lender": "The All-India Cooperative Industrial Development and Commercial Finance Bank of Western Region Limited",
+      "amount_inr": 25000000
+    },
+    {
+      "id": "L1003",
+      "form": "Accounts",
+      "filed": "2023-10-20",
+      "financial_year": "2022-23",
+      "unit": "crores",
+      "revenue": 12.4,
+      "profit": -1.35
+    },
+    {
+      "id": "L1004",
+      "form": "Accounts",
+      "filed": "2024-10-22",
+      "financial_year": "2023-24",
+      "unit": "crores",
+      "revenue": 15.8,
+      "profit": 1.12
+    },
+    {
+      "id": "L1005",
+      "form": "Annual return",
+      "filed": "2024-11-28",
+      "financial_year": "2023-24",
+      "shareholders": 12
+    }
+  ]
+}

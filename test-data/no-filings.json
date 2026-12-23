@@ -1,0 +1,5 @@
+{
+  "note": "Test fixture: valid JSON with zero filings.",
+  "company": "Empty Filings Test Pvt Ltd",
+  "filings": []
+}

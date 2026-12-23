@@ -1,0 +1,415 @@
+{
+  "note": "Test fixture: 42 financial years (1983-84 to 2024-25, made-up data).",
+  "company": "Kaveri Industrial Components Private Limited",
+  "filings": [
+    {
+      "id": "F1000",
+      "form": "Incorporation",
+      "filed": "1983-06-15",
+      "financial_year": null,
+      "directors": [
+        "Harish Mehta",
+        "Sunita Iyer"
+      ],
+      "capital_inr": 500000
+    },
+    {
+      "id": "F1001",
+      "form": "Share allotment",
+      "filed": "1995-02-10",
+      "financial_year": null,
+      "shares": 25000,
+      "raised_inr": 7500000
+    },
+    {
+      "id": "F1002",
+      "form": "Director joined",
+      "filed": "2008-09-04",
+      "financial_year": null,
+      "name": "Ananya Mehta"
+    },
+    {
+      "id": "F1003",
+      "form": "Director left",
+      "filed": "2014-03-20",
+      "financial_year": null,
+      "name": "Harish Mehta"
+    },
+    {
+      "id": "F1004",
+      "form": "Annual return",
+      "filed": "2025-11-18",
+      "financial_year": "2024-25",
+      "shareholders": 14
+    },
+    {
+      "id": "FY1983",
+      "form": "Accounts",
+      "filed": "1984-10-25",
+      "financial_year": "1983-84",
+      "unit": "lakhs",
+      "revenue": 14.1,
+      "profit": 1.3
+    },
+    {
+      "id": "FY1984",
+      "form": "Accounts",
+      "filed": "1985-10-25",
+      "financial_year": "1984-85",
+      "unit": "lakhs",
+      "revenue": 15.9,
+      "profit": 1.4
+    },
+    {
+      "id": "FY1985",
+      "form": "Accounts",
+      "filed": "1986-10-25",
+      "financial_year": "1985-86",
+      "unit": "lakhs",
+      "revenue": 18,
+      "profit": 1.6
+    },
+    {
+      "id": "FY1986",
+      "form": "Accounts",
+      "filed": "1987-10-25",
+      "financial_year": "1986-87",
+      "unit": "lakhs",
+      "revenue": 20.3,
+      "profit": 1.8
+    },
+    {
+      "id": "FY1987",
+      "form": "Accounts",
+      "filed": "1988-10-25",
+      "financial_year": "1987-88",
+      "unit": "lakhs",
+      "revenue": 22.9,
+      "profit": 2.1
+    },
+    {
+      "id": "FY1988",
+      "form": "Accounts",
+      "filed": "1989-10-25",
+      "financial_year": "1988-89",
+      "unit": "lakhs",
+      "revenue": 25.9,
+      "profit": 2.3
+    },
+    {
+      "id": "FY1989",
+      "form": "Accounts",
+      "filed": "1990-10-25",
+      "financial_year": "1989-90",
+      "unit": "lakhs",
+      "revenue": 29.3,
+      "profit": 2.6
+    },
+    {
+      "id": "FY1990",
+      "form": "Accounts",
+      "filed": "1991-10-25",
+      "financial_year": "1990-91",
+      "unit": "lakhs",
+      "revenue": 33.1,
+      "profit": 3
+    },
+    {
+      "id": "FY1992",
+      "form": "Accounts",
+      "filed": "1993-10-25",
+      "financial_year": "1992-93",
+      "unit": "lakhs",
+      "revenue": 37.4,
+      "profit": 3.4
+    },
+    {
+      "id": "FY1993",
+      "form": "Accounts",
+      "filed": "1994-10-25",
+      "financial_year": "1993-94",
+      "unit": "lakhs",
+      "revenue": 42.3,
+      "profit": 3.8
+    },
+    {
+      "id": "FY1994",
+      "form": "Accounts",
+      "filed": "1995-10-25",
+      "financial_year": "1994-95",
+      "unit": "lakhs",
+      "revenue": 47.8,
+      "profit": 4.3
+    },
+    {
+      "id": "FY1995",
+      "form": "Accounts",
+      "filed": "1996-10-25",
+      "financial_year": "1995-96",
+      "unit": "lakhs",
+      "revenue": 54,
+      "profit": 4.9
+    },
+    {
+      "id": "FY1996",
+      "form": "Accounts",
+      "filed": "1997-10-25",
+      "financial_year": "1996-97",
+      "unit": "lakhs",
+      "revenue": 61,
+      "profit": 5.5
+    },
+    {
+      "id": "FY1997",
+      "form": "Accounts",
+      "filed": "1998-10-25",
+      "financial_year": "1997-98",
+      "unit": "lakhs",
+      "revenue": 68.9,
+      "profit": 6.2
+    },
+    {
+      "id": "FY1998",
+      "form": "Accounts",
+      "filed": "1999-10-25",
+      "financial_year": "1998-99",
+      "unit": "lakhs",
+      "revenue": 77.9,
+      "profit": 7
+    },
+    {
+      "id": "FY1999",
+      "form": "Accounts",
+      "filed": "2000-10-25",
+      "financial_year": "1999-00",
+      "unit": "lakhs",
+      "revenue": 88,
+      "profit": 7.9
+    },
+    {
+      "id": "FY2000",
+      "form": "Accounts",
+      "filed": "2001-10-25",
+      "financial_year": "2000-01",
+      "unit": "lakhs",
+      "revenue": 99.4,
+      "profit": 8.9
+    },
+    {
+      "id": "FY2001",
+      "form": "Accounts",
+      "filed": "2002-10-25",
+      "financial_year": "2001-02",
+      "unit": "lakhs",
+      "revenue": 112.3,
+      "profit": 10.1
+    },
+    {
+      "id": "FY2002",
+      "form": "Accounts",
+      "filed": "2003-10-25",
+      "financial_year": "2002-03",
+      "unit": "lakhs",
+      "revenue": 126.9,
+      "profit": 11.4
+    },
+    {
+      "id": "FY2003",
+      "form": "Accounts",
+      "filed": "2004-10-25",
+      "financial_year": "2003-04",
+      "unit": "lakhs",
+      "revenue": 143.4,
+      "profit": 12.9
+    },
+    {
+      "id": "FY2004",
+      "form": "Accounts",
+      "filed": "2005-10-25",
+      "financial_year": "2004-05",
+      "unit": "lakhs",
+      "revenue": 162,
+      "profit": 14.6
+    },
+    {
+      "id": "FY2005",
+      "form": "Accounts",
+      "filed": "2006-10-25",
+      "financial_year": "2005-06",
+      "unit": "lakhs",
+      "revenue": 183.1,
+      "profit": 16.5
+    },
+    {
+      "id": "FY2006",
+      "form": "Accounts",
+      "filed": "2007-10-25",
+      "financial_year": "2006-07",
+      "unit": "lakhs",
+      "revenue": 206.9,
+      "profit": 18.6
+    },
+    {
+      "id": "FY2007",
+      "form": "Accounts",
+      "filed": "2008-10-25",
+      "financial_year": "2007-08",
+      "unit": "lakhs",
+      "revenue": 233.8,
+      "profit": 21
+    },
+    {
+      "id": "FY2008",
+      "form": "Accounts",
+      "filed": "2009-10-25",
+      "financial_year": "2008-09",
+      "unit": "lakhs",
+      "revenue": 205.7,
+      "profit": -12.3
+    },
+    {
+      "id": "FY2009",
+      "form": "Accounts",
+      "filed": "2010-10-25",
+      "financial_year": "2009-10",
+      "unit": "lakhs",
+      "revenue": 232.4,
+      "profit": 20.9
+    },
+    {
+      "id": "FY2010",
+      "form": "Accounts",
+      "filed": "2011-10-25",
+      "financial_year": "2010-11",
+      "unit": "lakhs",
+      "revenue": 262.6,
+      "profit": 23.6
+    },
+    {
+      "id": "FY2011",
+      "form": "Accounts",
+      "filed": "2012-10-25",
+      "financial_year": "2011-12",
+      "unit": "lakhs",
+      "revenue": 296.7,
+      "profit": 26.7
+    },
+    {
+      "id": "FY2012",
+      "form": "Accounts",
+      "filed": "2013-10-25",
+      "financial_year": "2012-13",
+      "unit": "lakhs",
+      "revenue": 335.3,
+      "profit": 30.2
+    },
+    {
+      "id": "FY2013",
+      "form": "Accounts",
+      "filed": "2014-10-25",
+      "financial_year": "2013-14",
+      "unit": "lakhs",
+      "revenue": 378.9,
+      "profit": 34.1
+    },
+    {
+      "id": "FY2014",
+      "form": "Accounts",
+      "filed": "2015-10-25",
+      "financial_year": "2014-15",
+      "unit": "lakhs",
+      "revenue": 428.2,
+      "profit": 38.5
+    },
+    {
+      "id": "FY2015",
+      "form": "Accounts",
+      "filed": "2016-10-25",
+      "financial_year": "2015-16",
+      "unit": "lakhs",
+      "revenue": 483.9,
+      "profit": 43.6
+    },
+    {
+      "id": "FY2016",
+      "form": "Accounts",
+      "filed": "2017-10-25",
+      "financial_year": "2016-17",
+      "unit": "lakhs",
+      "revenue": 546.8,
+      "profit": 49.2
+    },
+    {
+      "id": "FY2017",
+      "form": "Accounts",
+      "filed": "2018-10-25",
+      "financial_year": "2017-18",
+      "unit": "lakhs",
+      "revenue": 617.9,
+      "profit": 55.6
+    },
+    {
+      "id": "FY2018",
+      "form": "Accounts",
+      "filed": "2019-10-25",
+      "financial_year": "2018-19",
+      "unit": "lakhs",
+      "revenue": 698.2,
+      "profit": 62.8
+    },
+    {
+      "id": "FY2019",
+      "form": "Accounts",
+      "filed": "2020-10-25",
+      "financial_year": "2019-20",
+      "unit": "lakhs",
+      "revenue": 789,
+      "profit": 71
+    },
+    {
+      "id": "FY2020",
+      "form": "Accounts",
+      "filed": "2021-10-25",
+      "financial_year": "2020-21",
+      "unit": "lakhs",
+      "revenue": 694.3,
+      "profit": -41.7
+    },
+    {
+      "id": "FY2021",
+      "form": "Accounts",
+      "filed": "2022-10-25",
+      "financial_year": "2021-22",
+      "unit": "lakhs",
+      "revenue": 784.6,
+      "profit": 70.6
+    },
+    {
+      "id": "FY2022",
+      "form": "Accounts",
+      "filed": "2023-10-25",
+      "financial_year": "2022-23",
+      "unit": "lakhs",
+      "revenue": 886.6,
+      "profit": 79.8
+    },
+    {
+      "id": "FY2023",
+      "form": "Accounts",
+      "filed": "2024-10-25",
+      "financial_year": "2023-24",
+      "unit": "lakhs",
+      "revenue": 1001.9,
+      "profit": 90.2
+    },
+    {
+      "id": "FY2024",
+      "form": "Accounts",
+      "filed": "2025-10-25",
+      "financial_year": "2024-25",
+      "unit": "lakhs",
+      "revenue": 1132.1,
+      "profit": 101.9
+    }
+  ]
+}

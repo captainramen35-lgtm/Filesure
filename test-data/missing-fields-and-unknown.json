@@ -1,0 +1,36 @@
+{
+  "note": "Test fixture: missing fields, bad date, and unknown form type (made-up data).",
+  "company": "Deccan Precision Tools LLP",
+  "filings": [
+    {
+      "id": "M1001",
+      "form": "Accounts",
+      "filed": "2024-10-12",
+      "financial_year": "2023-24",
+      "unit": "lakhs",
+      "revenue": 140.2
+    },
+    {
+      "id": "M1002",
+      "form": "Board resolution",
+      "filed": "2024-11-01",
+      "financial_year": null
+    },
+    {
+      "id": "M1003",
+      "form": "Accounts",
+      "filed": "not-a-date",
+      "financial_year": "2024-25",
+      "unit": "lakhs",
+      "revenue": 182.6,
+      "profit": 19.4
+    },
+    {
+      "id": "M1004",
+      "form": "Director joined",
+      "filed": "2024-08-19",
+      "financial_year": null,
+      "name": "Sameer Verma"
+    }
+  ]
+}
